@@ -9,7 +9,6 @@
 🧠 **Machine Learning Algorithms Expert** @ AI Pilipinas Cebu<br>
 🌱 Previously **Senior Software Engineer & ML Engineer** @ Farmtri<br>
 🎓 BS Computer Engineering graduate, CIT-U (2026)<br>
-📊 DataCamp Scholar @ GDSC-USC<br>
 📫 **Open to remote / async AI engineering opportunities**
 
 # 🛠️ What I've Been Building:
