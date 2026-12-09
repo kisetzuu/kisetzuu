@@ -5,7 +5,7 @@
 
 # 💫 About Me:
 🤖 AI Engineer building production AI agents on the Microsoft/Azure stack (Semantic Kernel, Copilot Studio, Azure OpenAI)<br>
-💼 Previously **AI Solutions Engineer** @ Sparta Services LLC (Aug 2025 – Dec 2026)<br>
+💼 Previously **AI Engineer** @ Sparta Services LLC (Aug 2025 – Dec 2026)<br>
 🧠 **Machine Learning Algorithms Expert** @ AI Pilipinas Cebu<br>
 🌱 Previously **Senior Software Engineer & ML Engineer** @ Farmtri<br>
 🎓 BS Computer Engineering graduate, CIT-U (2026)<br>
